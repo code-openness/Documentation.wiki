@@ -1,4 +1,3 @@
-# Scholia Technology Stack
 
 Scholia is a python package and webapp for interaction with scholarly information in Wikidata.
 

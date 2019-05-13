@@ -1,3 +1,10 @@
+**Date:** <TODO>
+
+**Team:** <TODO>
+
+**Author:** <TODO>
+
+***
 
 Scholia is a python package and webapp for interaction with scholarly information in Wikidata.
 

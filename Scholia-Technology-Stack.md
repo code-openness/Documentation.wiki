@@ -2,7 +2,7 @@
 
 **Team:** Data Visualization
 
-**Author:** Lianm123
+**Author:** [Lianm123](https://github.com/Lianm123)
 
 ***
 

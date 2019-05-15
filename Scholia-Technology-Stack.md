@@ -1,8 +1,8 @@
-**Date:** 13.04.2019
+**Date:** 23.04.2019
 
 **Team:** Data Visualization
 
-**Author:** [Lianm123](https://github.com/Lianm123)
+**Author:** [Katharina Müller](https://github.com/Lianm123), [Abdullah Barhoum](https://github.com/AbdBarho), [Vitalij Krotov](https://github.com/vmk1vmk), [Viktoria Sorgalla](https://github.com/Tory94), [Celina Loeper](https://github.com/loepec), [Ulrike Bath](https://github.com/ulibath)
 
 ***
 

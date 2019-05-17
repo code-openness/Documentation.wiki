@@ -15,7 +15,7 @@
 * Related Persons in list with links to their scholia pages
 * The author's Orcid link (e.g.  [Orcid](https://orcid.org/0000-0002-9593-2294)) 
 
-### List of publications:
+### List of publications:
 * Date
 * Work (Titel eg.["Capturing meaning: Toward..."](https://tools.wmflabs.org/scholia/Q56876997), with link to the respective scholia page for the article)
 * Type (eg. document, scholarly article, scientific conference paper…)
@@ -29,7 +29,64 @@
 * Number of pages per year
     * Number of pages published
 * Venue statistics
+    * Needs venue information-> called venue? In querry
+    * Need to be able to count how many times a venue occured
+    * Need its short name (e.g. LNCS short hand for Lecture Notes in Computer Science) 
+    * Venue (e.g. lecture Notes in Computer Science with link to scholia page for it) 
+    * Topics (e.g. computer science)
+* Co-author graph 
+    * Need names of all co-authors -> with link to information so that following information can be called:
+        * Tätigkeit
+        * Familienname
+        * Geschlecht
+        * Arbeitsgebiet
+        * Wohnsitz
+        * Ist ein(e) (e.g. Mensch) 
+        * Geburtsort
+        * Wirkungsort
+        * Land der Staatsangehörigkeit
+        * Gesprochene oder publizierte Sprachen
+        * Promotionsbetreuer -> Name
+        * Doktorand -> Name oder Anzahl
+        * Öffentliches Amt oder Stellung
+        * Besuchte Bildungseinrichtung
+        * Bedeutende Werke -> Anzahl
+        * Zugehörigkeit zu  -> e.g. DABAI
+        * Schüler -> Anzahl
+* Topic scores
+    * Need: ?score ?topic ?topicLabel and ?work
+    * I’m not sure where the score comes from, but it would make sense to be the amount a certain topic appeared in all of the authors works
+* Topics of authored works
+    * ?count ?theme ?themeLabel ?example_work ?example_workLabel
+    * Count
+    * Theme (e.g Semantic MediaWiki, Wikipedia… with link to respective scholia page) 
+    * Example Work (e.g. Semantic Wikipedia with link to the its scholia page) 
+* Associated images
 
+* Topics-works matrix
+    * ?count ?theme_label ?work_label 
+* Timeline
+    * ?label ?beginning ?ending ?education_degree_label ?education_statement ?affiliation ?affiliation_statement ?affiliation_degree ?affiliation_degree_label  ?award_statement ?award_label 
+    * Publications
+    * Most cited publication is also noted 
+    * Affiliations with Unis, Institutes -> date of beginning of relationship
+    * Award, their names and date received
+* Academic tree
+    * ?student1 ?student1Label ?supervisor1 ?supervisor1Label
+* Locations
+    * ?image ?item ?itemLabel ?geo (?property_item_label AS ?layer
+    * It shows world map and locations where publications etc. happened
+* Citation statistics
+    * Count
+    * Work -> title (eg. Tissue-based map of the human protepme)
+* Citations by year
+    * ?citing_work ?count ?kind ?date ?year
+    * Citations from others
+    * Self-citations
+* Citing authors
+    * Count
+    * Citing author with link to scholia page
+    * Orcid (e.g. https://orcid.org/0000-0002-5617-4611)
 
 ## Institute Pages:
 

@@ -4,8 +4,8 @@ Welcome to the documentation wiki!
 # Team 2: Data Mapping
 
 # Team 3: Data Visualization
-[Intro to Team Goal](https://github.com/code-openness/Documentation/wiki/Contextualization-Visualization-with-Scholia)
-[DoD](https://github.com/code-openness/Documentation/wiki/Definition-of-Done-(DoD))
-[Scholia](https://github.com/code-openness/Documentation/wiki/Scholia-Technology-Stack)
-[Scholia Data Necessities](https://github.com/code-openness/Documentation/wiki/List-of-Necessary-Scholia-Data-and-Relations)
-[Other Visualisation Tools](https://github.com/code-openness/Documentation/wiki/Different-Visualization-Tools)
+* [Intro to Team Goal](https://github.com/code-openness/Documentation/wiki/Contextualization-Visualization-with-Scholia)
+* [DoD](https://github.com/code-openness/Documentation/wiki/Definition-of-Done-(DoD))
+* [Scholia](https://github.com/code-openness/Documentation/wiki/Scholia-Technology-Stack)
+* [Scholia Data Necessities](https://github.com/code-openness/Documentation/wiki/List-of-Necessary-Scholia-Data-and-Relations)
+* [Other Visualisation Tools](https://github.com/code-openness/Documentation/wiki/Different-Visualization-Tools)

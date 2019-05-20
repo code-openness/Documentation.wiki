@@ -97,14 +97,109 @@
 ### Representations of data: 
 * Employees and affiliated
     * Work -> number of published works
-
+    * Researcher -> their name and link to scholia page
+    * Description -> who they are (e.g researcher, Danish biomechanical    engineer, Danish bioinformatics professor, scientist …)
+    * Orcid of person and link to Orcid page
+* Co-author graph
+    * ?author1 ?author1Label ?image1 ?rgb
+    * ?author2 ?author2Label ?image2 
+    * ?publication_type ?work 
+* Advisor graph
+    * ?author1 ?author1Label ?rgb 
+    * ?author2 ?author2Label 
+    * ?gender1
+    * It is important to be able to display the links between the displayed persons
+    * They are connected because they all have the given Institute as their Employer/Arbeitsgeber
+* Recent publications
+    * Publication date
+    * Work -> Title
+    * Name of researchers
+* Page production
+    * per year per author. The number of pages for a multiple-author paper is distributed among the authors. The statistics is only for papers where the "number of pages" property has been set.
+    * ?year
+    * ?pages_per_author ?number_of_pages
+    * ?researcher ?researcher_of_paper ?researcher_label ?work ?year
+    * It shows:
+        * Year
+        * Name of Author
+        * Number of pages each author published in the given year
+* Most cited papers with affiliated first author
+    * ?count ?work ?workLabel 
+    * ?citing_work
+    * ?researcher
+    * ?researcher_statement
+    * It seems to count how many times a paper published from an author at the Institute was cited  
+* Co-author-normalized citations per year
+    * Looks at all authors, how many times each author was cited per year 
+    * ?year (SUM(?citations_per_author_) AS ?citations_per_author) ?researcherLabel
+    * ?work wdt:P50 | wdt:P2093 ?researcher_of_paper .
+    * ?researcher .
+    * ?citing_work
+    * ?date . 
+* Awards
+    * Count
+    * Award Name and Scholia page link to the Award 
+    * Names of recipient/recipients without links to their pages
+* Gender distribution
+    * Number of males
+    * Number of females 
 
 ## Journal Pages: 
-
-
+(Example: [NeuroImage](https://tools.wmflabs.org/scholia/venue/Q1981225)([Q1981225](https://www.wikidata.org/wiki/Q1981225)))
+* Name of Journal
+* Journal Wikidata ID
+* Description from Wikipedia
+* Related Journals with links to their scholia pages
+###  Representations of data: 
+* Recently Published works: 
+    * (MIN(?publication_date_) AS ?publication_date)
+    *   ?work ?workLabel
+    *   ?author_label; ?author
+    * Publication date
+    * Work -> Paper titles with links to their scholia pages
+    * Names of Authors 
+* Topics:
+    * ?count ?topic ?topicLabel ?example_work ?example_workLabel
+    * Count
+    * Topic (e.g attention, neuroimaging, schizophrenia and links to the     topics respective scholia page) 
+    * Title and link to an example work, in which the topic was discussed
+* Authors images
+    * (SAMPLE(?image_) AS ?image) 
+    * ?author ?authorLabel ?count
+* Prolific authors
+    * Count
+    * Author name with scholia page link
+    * Authors Orcid 
+    * Title and link to an example work of the author
+* Most cited articles
+    * Count
+    * Work -> title and scholia link 
+    * Example citing work -> Name and scholia link of article that cited     the respective work
+* Most cited authors
+    * Count
+    * Author Name and scholia link
+    * Authors Orcid
+    * Example cited work -> title and scholia link of work, which was cited by other works
+    * Example citing work -> title and scholia link of work, which cites the previously described work 
+* Citation distribution
+* Cite venues
+    * Count
+    * Short name 
+    * Name of cited journal with scholia page
+* Venues cited from
+    * Count
+    * Short name of cited journal
+    * Name of cited journal with link to their scholia page
+### Not yet completed data representations: 
+* Gender distributions
+* Authors
+* Authorship 
 
 ## Library Pages:
-
+(Example: [Public Library of Science](https://tools.wmflabs.org/scholia/publisher/Q233358) ([Q233358](https://www.wikidata.org/wiki/Q233358)))
+* Name of Library
+* Library Wikidata ID
+* Description from Wikipedia
 
 ## Topic Pages:
 

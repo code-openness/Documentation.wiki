@@ -346,8 +346,75 @@
 
 # Comparisons: 
 ## Organizations: 
+([Example](https://tools.wmflabs.org/scholia/organizations/Q1269766,Q193196))
+* The Organizations being compared:
+    * Their name and scholia page links
+    * Description (e.g. University)
+    * Location (Name and scholia page link for location) 
+    * Country Name and scholia page link
+* Co-authorships
+    * Name and scholia link for Author 1 
+    * Name and scholia link for Author 2
+    * Work they both worked on
+        * Name and scholia link for the given work
+    * ?author1 ?author1Label ?author2 ?author2Label ?work ?workLabel 
+    * ?organization1 ?organization2
+* Works per year
+    * Line graphs comparing the number of works published over time between the two organizations 
+    * ?year (COUNT(?work) AS ?number_of_works) ?organization ?organizationLabel 
+* Citations per year
+    * Line graphs comparing the amount of citations of works from each organization over time
+    * ?year_of_citation
+    * ?number_of_citations
+    * ?organization ?organizationLabel  
+    * ?citing_work ?publication_date
+* Citations to works ratio
+    * The ratio between the number of citations received and the works authored per organization per year.
+    * (?year_of_citation AS ?year)
+    * (?number_of_citations/?number_of_works AS ?citations_to_works_ratio)
+    * ?number_of_works
+    * ?number_of_citations
+    * ?organization ?organizationLabel  
+    * ?citing_publication_date
+* Topics
+    * Tree map of most common topics in works authored by people associated with the organizations
+    * ?number_of_works
+    * ?topic ?topicLabel
+    * ?organization ?organizationLabel  
+* Topics Table
+    * Number of works 
+    * For the given Topic name and scholia page link
+    * The associated Organization and its scholia page link
 
 ## Authors: 
+* List of Authors being compared
+    * Author name and scholia page link
+    * Description (e.g. prof, of Semantic Web tech) 
+    * Example work
+        * Name and scholia page link to given article
+* List of common authored works
+    * List of works in which the chosen authors were co-authors
+    * Co-author count
+    * Work
+        * Name and scholia link to topic page
+    * Name of Authors
+    * ?coauthor_count ?work ?workLabel ?authors
+* Number of works per publication year
+    * It shows bar graphs comparing the amount each author published in each given year
+    * ?year ?number_of_works ?author ?author_label
+    * ?publication_date
+* Number of citations per publication year
+    * Compares how often each author is cited for their work in other works over time
+    * ?year ?number_of_citations ?author ?author_label
+    * ?work ?publication_date
+* Co-author graph
+    * ?author ?authorLabel ?work ?workLabel 
+    * It shows how works all authors worked on connect to each other 
+    * It also indicates additional co-authors not part of the comparison 
+    * E.g. Tim Berners-Lee connects the other two authors as he worked with both, but they never worked together on their own.
 
 # Notes: 
-
+* Any information available in graphs is taken from the Wikidata database
+    * As such it might not need to be added by Team #1
+    * The information available also depends on type of data e.g Person, country, topic etc. which changes the information displayed in the graph 
+* Locations and Countries are displayed using the Topic template 

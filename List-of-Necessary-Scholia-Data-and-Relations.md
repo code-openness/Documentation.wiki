@@ -247,13 +247,102 @@
     * Example work 
         * Article title to do with topic and link to its scholia page
 * Co-occurring topics graph
-
-
-
+    * Only a maximum of the 400 most often occuring links are shown
+        * E.g. Brazil, genomics, antibody, West Nile Virus etc. 
+    * ?topic1 ?topic1Label ?topic2 ?topic2Label 
+    * A topic point contains following information: 
+        * Zusammensetzung des Virusgenoms
+        * Ursache von
+        * Medizinisches Fachgebiet
+        * Übergeordnetes Taxon
+        * Taxonomisher Rang
+        * Arbeitsliste eines Wikimedia-Projekts
+        * Ist ein(e) (e.g. taxon)
+        * Unterklasse von ->Anzahl
+    * If a country is a topic:
+        * Zeitzone
+        * Amtssprache
+        * Notrufnummer
+        * Hauptstadt 
+        * Währung
+        * Flagge
+        * Hymne
+        * Top-Level-Domain
+        * Kategorie für Personen mit Bezug
+        * Diplomatische Beziehung
+        * Währung
+        * Liegt in der Verwaltungdeinheit
+        * Leiter der Regierung
+        * etc.
+* Co-occurring topics map
+    * Location geotags for each topic
+    * Displayed on maps
+    * ?location ?locationLabel
+    * ?geo
+    * ?example_work ?example_workLabel
+* Author score
+    * Authors scored according to field of work, publications within the topic and citing works within the topic.
+    * Displays a weighted bubble with the Authors name
+    *  ?score ?author ?authorLabel
+    * ?cited_work wdt:P50 ?author .
+* Author score Table
+    * Score
+    * Author name and scholia page link
+    * Example work title and scholia page link 
+* Venues and series publishing works about the topic
+    * ?count ?short_name ?venue ?venueLabel ?work
+    * Count
+    * Short name for Venue (e.g. PLOS NTDs)
+    * Venue with scholia page link (e.g. PLOS Neglected Tropical Diseases) 
+* Work cited from works on the topic
+    * ?count ?cited_work ?cited_workLabel ?work
+    * Count
+    * Cited work (its title and link to scholia page) 
+    * Intends to show the most cited works for the given topic. 
+* Authors cited from works on the topic
+    * ?number_of_citations ?author ?authorLabel ?cited_work_example ?cited_work_exampleLabel
+    * ?author ?work ?cited_work
+    * Number of citations
+    * Author name and link to scholia page
+    * Cited work example 
+        * Article name by author and link to scholia page 
 
 ## Prize/Award Pages: 
-
-
+(Example: [Jorck's Prize](https://tools.wmflabs.org/scholia/award/Q27864180) ([Q27864180](https://www.wikidata.org/wiki/Q27864180)))
+### Representations of data: 
+* List of recipients
+    * ?year
+    * ?recipient ?recipientLabel 
+    * ?example_work ?example_workLabel
+    * ?award_statement ?time ? work
+    * Year
+    * Recipient name and link to their scholia page
+    * Example work 
+        * Title and scholia page link for given article 
+* Images of recipients
+    * ?year
+    * ?recipient ?recipientLabel 
+    * ?image
+    * ?award_statement
+* Topics of works by recipients
+    * The most popular topic for recipients of award 
+    * ?count ?topic ?topicLabel 
+    * ?work ?count ?recipient
+* Recent publications by recipients
+    * Publication date
+    * The name and scholia link of the published work
+    * Recipient name and scholia link
+* Co-awards
+    * ?number_of_corecipients ?award ?awardLabel ?recipient 
+    * Not always available 
+* Location of recipients
+    * Shows locations on map of the recipients
+    * ?recipient ?recipientLabel ?image ?item ?itemLabel ?geo ?layer
+    * ?property_item_label ?property ?property_item 
+* Gender distribution
+    * ?count ?gender ?genderLabel 
+    * ?recipient ?gender
+    * Show how many women and men have won the award respectively 
 
 # Comparisons: 
 ## Organizations: 

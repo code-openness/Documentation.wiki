@@ -200,8 +200,56 @@
 * Name of Library
 * Library Wikidata ID
 * Description from Wikipedia
+### Representations of data: 
+* Journals and other collections
+    * Number of works
+    * BFI
+    * Journal name and link to its scholia page
+    * Theme of journal (e.g. science, genetics, pathogen…)
+* Recently established journals
+    * Journal names
+    * Date the first of its kind was published
+* Most cited papers
+    * Number of citations
+    * Work -> its title and scholia link
+    * The name of the journal the work was published in
+        * With the scholia page link for the journal
+* As function of number of published works
+    * ?work_count ?citation_count ?journal ?journalLabel 
+    * ?work ?citing_work
 
 ## Topic Pages:
+(Example: [Zika Virus](https://tools.wmflabs.org/scholia/topic/Q202864) ([Q202864](https://www.wikidata.org/wiki/Q202864)))
+* Name of Topic
+* Wikidata ID for topic
+* List of related topics and their links to the Scholia pages
+### Representations of data: 
+* Recently published works on topic
+    * ?date ?work ?workLabel ?topics ?topic ?topic_label
+    * Publication date
+    * Work -> title and scholia link to work
+    * Topics (e.g. Zika virus) 
+* Publications per year
+    * ?year ?work ?number_of_publications ?article_type ?earliest_year ?type
+    * Number of publications
+    * Type of publication (e.g. clinical trial, erratum, film, literature review…) 
+* Authors publishing about the topic
+    * Count
+    * Author name and scholia link
+    * Authors Orcid and link to orcid page
+* Co-author graph
+    * The 25 most prolific authors and their co-authors
+    * ?author1 ?author1Label ?rgb ?author2 ?author2Label ?gender1 ?work
+    * For information necessary about author check Author page information list above
+* Co-occurring topics 
+    * Count
+    * Topic and scholia page link (e.g. Zika virus infection or congenital Zika virus infection) 
+    * Example work 
+        * Article title to do with topic and link to its scholia page
+* Co-occurring topics graph
+
+
+
 
 ## Prize/Award Pages: 
 

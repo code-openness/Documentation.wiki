@@ -89,6 +89,14 @@
     * Orcid (e.g. https://orcid.org/0000-0002-5617-4611)
 
 ## Institute Pages:
+(Example: [Technical University of Denmark](https://tools.wmflabs.org/scholia/organization/Q1269766) ([Q1269766](https://www.wikidata.org/wiki/Q1269766)))
+* Institute Name
+* Institute Wikidata ID
+* Small description of Institute from Wikipedia
+* List of related Institutes with links to their respective scholia page
+### Representations of data: 
+* Employees and affiliated
+    * Work -> number of published works
 
 
 ## Journal Pages: 

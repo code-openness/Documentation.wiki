@@ -3,7 +3,8 @@ Welcome to the documentation wiki!
 
 # Team 2: Data Mapping
 * [Access Wikibase](https://github.com/code-openness/Documentation/wiki/Access-Wikibase)
-* [Virtaul Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)
+* [Virtual Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)
+* [Technology] (https://github.com/code-openness/Documentation/wiki/Technology)
 
 # Team 3: Data Visualization
 * [Intro to Team Goal](https://github.com/code-openness/Documentation/wiki/Contextualization-Visualization-with-Scholia)

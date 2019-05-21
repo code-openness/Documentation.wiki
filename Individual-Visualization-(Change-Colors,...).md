@@ -8,7 +8,7 @@
 For adding a individual color in a graph, you could use `?rgb`. With the HTML color code, you could define your color.
 
 ### Some examples
-source: https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples#Overall_causes_of_death_ranking
+source code from: https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples#Overall_causes_of_death_ranking
 
 ```SPARQL
 #defaultView:Graph

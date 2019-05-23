@@ -15,6 +15,7 @@ In general Wikidata contains many items, each item contains properties and each 
 
 Example 1: Venues
 Let's once again take a look at the Scholia page for Jens Nielsen: https://tools.wmflabs.org/scholia/author/Q16733372. Here we see that he has the Wikidata item id: Q16733372. 
+
 One possibility is to show the venue statistics for his works, as seen [here](https://w.wiki/4G2). As you can see, it shows a weighted account of venues, for example "Biotechnology and Bioengineering" or "Applied Microbiology".
 If we follow Jens' Id to the [Wikidata page](https://www.wikidata.org/wiki/Q16733372) we see that he has information under properties, such as: 
 * instance of (value is human)
@@ -42,7 +43,9 @@ GROUP BY ?venue ?count
 ORDER BY DESC(?count) `
 
 Here we see that it actually looks at items of the property "work". In the list of these, it searches for: "work has author Jens Nielsen" or "all work items with property P50(Author) equal to Q16733372(Jens Nielsen's Wikidata ID)". 
+
 The second step is to then take one of these works and check for the statement wdt:P1433, which means "published in". 
+
 As such, the found value in that statement is then saved as a venue and can later be counted. For example: "Biotechnology and Bioengineering" occurred 69 times in Prof. Nielsen's works. 
 
 

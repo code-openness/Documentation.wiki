@@ -13,3 +13,4 @@ Welcome to the documentation wiki!
 * [Scholia Data Necessities](https://github.com/code-openness/Documentation/wiki/List-of-Necessary-Scholia-Data-and-Relations)
 * [Other Visualisation Tools](https://github.com/code-openness/Documentation/wiki/Different-Visualization-Tools)
 * [Individual Visualization](https://github.com/code-openness/Documentation/wiki/Individual-Visualization-(Change-Colors,...))
+ * [Scholia's Grant Proposal](https://github.com/code-openness/Documentation/wiki/Grant-Proposal)

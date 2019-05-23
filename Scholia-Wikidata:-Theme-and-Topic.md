@@ -48,5 +48,10 @@ The second step is to then take one of these works and check for the statement w
 
 As such, the found value in that statement is then saved as a venue and can later be counted. For example: "Biotechnology and Bioengineering" occurred 69 times in Prof. Nielsen's works. 
 
+Example 2: Topics
+looks at authors property/statement wdt:P101 (Arbeitsgebiet), "Themenkreis, auf dem eine Person oder Institution ihre Haupttätigkeit (Property:P106) entfaltet". As well as, the property wdt:P921 (Schlagwort), "zentrales Thema des Werks", in terms of the authors list of works. 
+
+Example 3: Themes
+looks at work items for given author and searches for the statement/property wdt:P921, which means Schlagwort. Meaning: "das zentrale Thema des Werks". 
 
 

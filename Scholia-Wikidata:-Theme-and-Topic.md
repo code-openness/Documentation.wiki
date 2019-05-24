@@ -27,7 +27,8 @@ If we follow Jens' Id to the [Wikidata page](https://www.wikidata.org/wiki/Q1673
 
 However, we can't find information about his works, thus no information about venues. To get those we have to do a SPRQL query. The code for it is:
 
-`#defaultView:BubbleChart
+```
+#defaultView:BubbleChart
 SELECT ?count ?venue (SAMPLE(?venue_label_) AS ?venue_label) 
 WITH {
   SELECT (COUNT(?work) as ?count) ?venue WHERE {
@@ -43,7 +44,8 @@ WHERE {
   BIND(COALESCE(?short_name, ?long_venue_label) AS ?venue_label_)
 }
 GROUP BY ?venue ?count
-ORDER BY DESC(?count) `
+ORDER BY DESC(?count) 
+```
 
 Here we see that it actually looks at items of the property "work". In the list of these, it searches for: "work has author Jens Nielsen" or "all work items with property P50(Author) equal to Q16733372(Jens Nielsen's Wikidata ID)". 
 
@@ -53,7 +55,8 @@ As such, the found value in that statement is then saved as a venue and can late
 
 ### Example 2: Topics
 looks at authors property/statement wdt:P101 (Arbeitsgebiet), "Themenkreis, auf dem eine Person oder Institution ihre Haupttätigkeit (Property:P106) entfaltet". As well as, the property wdt:P921 (Schlagwort), "zentrales Thema des Werks", in terms of the authors list of works. 
-`#defaultView:BubbleChart
+```
+#defaultView:BubbleChart
 SELECT ?score ?topic ?topicLabel
 WITH {
   SELECT
@@ -87,12 +90,14 @@ WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en,da,de,es,jp,no,ru,sv,zh". }
 }
 ORDER BY DESC(?score)
-LIMIT 200`
+LIMIT 200
+```
 
 
 ### Example 3: Themes
 looks at work items for given author and searches for the statement/property wdt:P921, which means Schlagwort. Meaning: "das zentrale Thema des Werks". 
-`#defaultView:Table
+```
+#defaultView:Table
 SELECT ?count ?theme ?themeLabel ?example_work ?example_workLabel
 WITH {
   SELECT (COUNT(?work) AS ?count) ?theme (SAMPLE(?work) AS ?example_work)
@@ -106,5 +111,6 @@ WHERE {
   INCLUDE %result
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en,da,de,es,fr,jp,nl,no,ru,sv,zh" . } 
 }
-ORDER BY DESC(?count) `
+ORDER BY DESC(?count) 
+```
 

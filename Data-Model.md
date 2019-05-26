@@ -10,7 +10,7 @@ While we tried to stick to the WikiData Data Model when importing our data, we d
 
 Here is a list with our chosen properties and the corresponding data types that each property accepts:
 
-
+//TODO: update when we have defined all different data types
 |name|data type|
 |---|---|
 |instance of|multiple_items|

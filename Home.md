@@ -14,3 +14,4 @@ Welcome to the documentation wiki!
 * [Other Visualisation Tools](https://github.com/code-openness/Documentation/wiki/Different-Visualization-Tools)
 * [Individual Visualization](https://github.com/code-openness/Documentation/wiki/Individual-Visualization-(Change-Colors,...))
  * [Scholia's Grant Proposal](https://github.com/code-openness/Documentation/wiki/Grant-Proposal)
+* [Scholia to SPARQL - Topic/Theme](https://github.com/code-openness/Documentation/wiki/Scholia-Wikidata:-Theme-and-Topic)

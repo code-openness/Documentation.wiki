@@ -98,4 +98,11 @@ SELECT ?workLabel WHERE {
 }
 ```
 
-
+```sparql
+#get all lectures in Potsdam by M.Stock 
+SELECT ?workLabel WHERE { 
+ ?work P Q<place: Potsdam> 
+ ?work P Q<base: lecture> 
+ ?work P Q<creator: Stock, M.> 
+}
+```

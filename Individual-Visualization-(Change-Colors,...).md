@@ -4,6 +4,8 @@
 
 **Author:** [Viktoria Sorgalla](https://github.com/Tory94)
 
+---
+
 ## Add an individual color
 For adding a individual color in a graph, you could use `?rgb`. With the HTML color code, you could define your color.
 

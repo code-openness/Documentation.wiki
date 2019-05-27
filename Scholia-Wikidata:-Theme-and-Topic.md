@@ -1,3 +1,11 @@
+**Date:** 11.05.2019
+
+**Team:** Data Visualization
+
+**Author:** [Katharina Müller](https://github.com/Lianm123)
+
+***
+
 # Here are some examples on how Scholia accesses information from Wikidata. 
 
 ## Some important links are: 
@@ -27,7 +35,7 @@ If we follow Jens' Id to the [Wikidata page](https://www.wikidata.org/wiki/Q1673
 
 However, we can't find information about his works, thus no information about venues. To get those we have to do a SPRQL query. The code for it is:
 
-```
+```SPARQL 
 #defaultView:BubbleChart
 SELECT ?count ?venue (SAMPLE(?venue_label_) AS ?venue_label) 
 WITH {
@@ -55,7 +63,7 @@ As such, the found value in that statement is then saved as a venue and can late
 
 ### Example 2: Topics
 looks at authors property/statement wdt:P101 (Arbeitsgebiet), "Themenkreis, auf dem eine Person oder Institution ihre Haupttätigkeit (Property:P106) entfaltet". As well as, the property wdt:P921 (Schlagwort), "zentrales Thema des Werks", in terms of the authors list of works. 
-```
+```SPARQL 
 #defaultView:BubbleChart
 SELECT ?score ?topic ?topicLabel
 WITH {
@@ -96,7 +104,7 @@ LIMIT 200
 
 ### Example 3: Themes
 looks at work items for given author and searches for the statement/property wdt:P921, which means Schlagwort. Meaning: "das zentrale Thema des Werks". 
-```
+```SPARQL 
 #defaultView:Table
 SELECT ?count ?theme ?themeLabel ?example_work ?example_workLabel
 WITH {

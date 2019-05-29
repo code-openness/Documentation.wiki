@@ -1,4 +1,4 @@
-Lets Take a look at a concrete example publication and see how does it fit our data model.
+In this page we are going to use a running example to explain our data model.
 
 Since Wikidata does not differentiate between classes and items, we are going using shapes to distinguish them:
 - &#9645; for Classes

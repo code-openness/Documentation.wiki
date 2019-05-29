@@ -54,6 +54,14 @@ Our Creator diagram is fairly simple:
 
 ![Creators](https://github.com/code-openness/Data/blob/master/docs/images/Creators.png)
 
+
+We also have the following base types:
+- Publisher
+- Place of Publication
+- Journal
+- Conference
+- Series
+
 ### SPARQL query examples
 **Note**: since we are describing the data and the model that we have, and not the data in the WikiBase instance, we are going to use the following idioms:
 - `P<instance of>`: means the id of the instance of property in the local WikiBase instance.

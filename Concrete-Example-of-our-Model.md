@@ -6,12 +6,12 @@ Since Wikidata does not differentiate between classes and items, we are going us
 
 So our example publication will be a circle in this case since its an item:
 
-![Our Item](https://github.com/code-openness/Data/blob/example/docs/images/item.png)
+![Our Item](https://github.com/code-openness/Data/blob/master/docs/images/item.png)
 
 ***
 Every publication in our data is an instance of the base class Work:
 
-![instance](https://github.com/code-openness/Data/blob/example/docs/images/instance.png)
+![instance](https://github.com/code-openness/Data/blob/master/docs/images/instance.png)
 
 Here we see the first property in our model: `instance of`. It accepts an Item as value, and this item is the parent class of the given instance.
 
@@ -47,7 +47,7 @@ Starting by the first entry in our table:
 
 The Label property is actually saved in the node itself, and does not create any connections to other nodes. We are going to use the label as the name of the node in the coming diagrams.
 
-![label](https://github.com/code-openness/Data/blob/example/docs/images/label.png)
+![label](https://github.com/code-openness/Data/blob/master/docs/images/label.png)
 
 We can get the label by simply adding the string `Label` at the end of the variable name:
 ```sparql
@@ -68,13 +68,13 @@ There are two authors for this publication, as well as one editor.
 
 Authors and Editor in our data model are both classes, and they both inherit from one base class: Creator.
 
-![creator](https://github.com/code-openness/Data/blob/example/docs/images/creator.png)
+![creator](https://github.com/code-openness/Data/blob/master/docs/images/creator.png)
 
 The `subclass` relationship between the classes has a **transitive** effect: every item that is instance of Author or Editor, is automatically an instance of Creator.
 
 If we add our authors and editors to the model, we will have the following:
 
-![authors](https://github.com/code-openness/Data/blob/example/docs/images/authors.png)
+![authors](https://github.com/code-openness/Data/blob/master/docs/images/authors.png)
 
 Using this information in a query:
 
@@ -105,7 +105,7 @@ We define some addition properties (not to be confused with their respective cla
 
 Using this information we can connect our example with the corresponding creators (the classes Author, Editor and Creator are omitted for clarity):
 
-![with authors](https://github.com/code-openness/Data/blob/example/docs/images/with_authors.png)
+![with authors](https://github.com/code-openness/Data/blob/master/docs/images/with_authors.png)
 
 example queries:
 
@@ -132,11 +132,11 @@ Going back to our entries:
 
 To add this to our model, we introduce our publication type hierarchy (not the full list, omitted for clearness, see full list [here](https://github.com/code-openness/Documentation/wiki/Data-Model))
 
-![types](https://github.com/code-openness/Data/blob/example/docs/images/types.png)
+![types](https://github.com/code-openness/Data/blob/master/docs/images/types.png)
 
 Next, we use the `publication type` property to connect the actual work with the corresponding publication type:
 
-![type connected](https://github.com/code-openness/Data/blob/example/docs/images/type_connected.png)
+![type connected](https://github.com/code-openness/Data/blob/master/docs/images/type_connected.png)
 
 Example queries:
 ```sparql
@@ -163,12 +163,12 @@ Further entries:
 
 We created base classes in our model for Publisher and Place of Publication, since the same Publisher can be responsible for multiple works, and multiple publications can be at the same place. (there are other base classes with the same purpose, see list [here](https://github.com/code-openness/Documentation/wiki/Data-Model#properties))
 
-![publisher](https://github.com/code-openness/Data/blob/example/docs/images/publisher.png)
+![publisher](https://github.com/code-openness/Data/blob/master/docs/images/publisher.png)
 
 And then we connect the new items to our original example using the properties: `publisher` and `place of publication` (omitted some nodes for clarity):
 
 
-![with publiser](https://github.com/code-openness/Data/blob/example/docs/images/with_publisher.png)
+![with publiser](https://github.com/code-openness/Data/blob/master/docs/images/with_publisher.png)
 
 ***
 And now for the last entry in our data:
@@ -181,7 +181,7 @@ We defined the property `year` which accepts a **literal**, literals reside in t
 
 Filling this into our diagram, we get the final state of the nodes:
 
-![final](https://github.com/code-openness/Data/blob/example/docs/images/final.png)
+![final](https://github.com/code-openness/Data/blob/master/docs/images/final.png)
 
 
 ***

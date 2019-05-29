@@ -1,6 +1,7 @@
 Welcome to the documentation wiki!
 # Team 1: Data Context
 * [Data Model](https://github.com/code-openness/Documentation/wiki/Data-Model)
+* [Concrete Example of the Data Model](https://github.com/code-openness/Documentation/wiki/Concrete-Example-of-our-Model)
 # Team 2: Data Mapping
 * [Access Wikibase](https://github.com/code-openness/Documentation/wiki/Access-Wikibase)
 * [Virtual Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)

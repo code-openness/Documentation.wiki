@@ -99,7 +99,7 @@ SELECT ?creatorLabel WHERE {
 ***
 So how does this connect with our example publication?
 
-We define some addition properties (not to be confused with their respective classes):
+We define some additional properties (not to be confused with their respective classes):
 - `author`: defines the author(s) of a publication
 - `editor`: defines the editor(s) of a publication
 

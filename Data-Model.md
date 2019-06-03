@@ -22,7 +22,7 @@ To check the completeness of the data, a small script was written, which tells u
 |endpage|2927|35,39%|
 |issue|4808|58,14%|
 |vol|4391|53,10%|
-|year|35|0,42|
+|year|35|0,42%|
 |place|5348|64,67%|
 |conference|7885|95,34%|
 |relation|6930|83,80%|
@@ -80,6 +80,42 @@ Here is a list with our chosen properties and the corresponding data types that 
 |pages|string|
 |title|string|
 |reference URL|string|
+
+
+|Label| Properties Wikidata|
+|---|---|
+|Language|no number|
+|Label|no number|
+|Description|no number|
+|Also know as| no number|
+|instance of|P31|
+|author|P50|
+|publication date|P577|
+|published in|P1433|
+|volume|P478|
+|issue|P433|
+|page(s)|P304|
+|DOI|P356|
+|publisher|P123|
+|editor|P98|
+|place of publication|P291|
+|title|P357 oder P1476|
+|collection|P195|
+|edition number|P393|
+|official website|P856|
+|book|Q571|
+|doctorial thesis|P1026|
+|software|Q7397|
+|scientific journal|Q5633421|
+|diploma|Q217577|
+|data publication|Q17051824|
+|lecture|Q603773|
+|newspaper|Q11032|
+|report|Q10870555|
+|publication|Q732577|
+|scholarly article|Q13442814|
+|creator|Q2500638|
+|subclass of|P279|
 
 ### Base types
 There are 3 base types in our model, all of our items inherit from these directly or indirectly:

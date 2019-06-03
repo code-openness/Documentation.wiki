@@ -1,4 +1,53 @@
+# Documentation
+The main objective defined by us is to make the bibliographic data of PIK accessible. Therefore, this group is responsible for the quality and structure of the data so that others have easier access to the data. 
+First of all, it is necessary to understand what bibliographic data is and how it is structured. It is a data format used to describe books and other media. It determines what information about the media should appear in a title track, such as the name of the author, the title, the year of publication, and many more. The order and the data types can be specified. There are different vocabularies to describe bibliographic resources.
+In order to visualize the data well later, some things must be clarified beforehand concerning structure and quality. 
+
+## Quality of the dataset
+First, we looked at the completeness and consistency of the data.
+To check the completeness of the data, a small script was written, which tells us the empty cells within a column. In order to get a better understanding of it. Whether these are many or few empty cells, we have additionally calculated the percentage of empty cells per column. 
+
+|column name|number of empty cells*|percent of empty cells*|
+|---|---|---|
+|ID|0|0%|
+|type|7|0,08%|
+|title|7|0,08%|
+|authors|7|0,08%|
+|editors|6615|79,99%|
+|keywords|4953|59,89%|
+|publisher|5474|66,19%|
+|journal|3777|45,67%|
+|booktitle|6754|81,67%|
+|startpage|2662|32,19%|
+|endpage|2927|35,39%|
+|issue|4808|58,14%|
+|vol|4391|53,10%|
+|year|35|0,42|
+|place|5348|64,67%|
+|conference|7885|95,34%|
+|relation|6930|83,80%|
+|link|7296|88,22%|
+|comment|7349|88,86%|
+|x1|7694|93,04%|
+|x4|3802|45,97%|
+
+*The number and percentage refers to the respective column.
+
+We calculated this output to remove columns containing too many empty cells. We have rejected this idea afterwards, because we want to keep all the data for safety's sake, because at this stage of the project it is not clear yet whether some columns may be of interest later in the process. In addition, it may be possible to fill empty cells later.
+To check the consistency of the data, you must then look directly into the data set. Looking closer at the data, we noticed that almost all columns contain some inconsistencies. Thus, one must first consider, with which columns to begin the cleaning process.
+First, we cleaned up the names of the authors, as some names contain the full first and last name, and again, the name was abbreviated in others. A uniform structure is important for further work. There are two approaches to this problem. Either you abbreviate the first names, or you try to complete the incomplete first names. This can e.g. by the DOI (Digital Object Identifier) of the corresponding publication. 
+We decided to use the short form to reduce the iteration time in our project. If there is still time in the end, you could consider whether to complete the name, as this would actually be the nicer option. 
+Next, we looked at the column "year". On the one hand, the entries containing "submitted" or no publication date have been removed from the data pool. In addition, the data in the column was rounded to the year, as some entries contained a fully filled date (dd.mm.yyyy) and others only the year. 
+
+// TODO: add other modifications 
+
+
 ## Our Data Model
+In order for the other groups to be able to work with the data the quality as well as the structure must be respected, otherwise it will become difficult in the future to transfer the file to the database or to visualize it.
+Since the data is made available through the GUI and query service of a Wikibase environment, one has to deal with the structure of Wikidata.
+Wikidata is a database for collecting structured data. It is free and can be read and edited by both humans and machines. It serves as a central storage for data of all Wikimedia projects, e.g. Wikipedia, Wikisource etc.
+It consists of elements, characteristics, qualifications, references and rankings. Elements and properties are uniquely classified by Uniform Resource Identifiers.
+
 While we tried to stick to the WikiData Data Model when importing our data, we decided to use our own simplified model, mainly because the data we have is incomplete and incompatible with the model of WikiData, and to ease the access and visualisation of the data.
 
 ### Properties

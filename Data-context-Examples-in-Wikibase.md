@@ -1,13 +1,20 @@
 Get all publication type(data types) of instance of work 
+
 select ?itemLabel where{
+
   ?item wdt:P1 wd:Q2
+
   service wikibase:label{
+
    bd:serviceParam wikibase:language "[AUTO_LANGUAGE]"
+
   }
 }
 
 Get all instance of work with publication type book
+
 select ?item where{
+
   ?item wdt:P7 wd:Q12
 }
 

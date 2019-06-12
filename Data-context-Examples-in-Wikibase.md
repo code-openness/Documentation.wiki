@@ -19,31 +19,31 @@ select ?item where{
 }
 
 
-Article in Book - Q16615 - Modeling the possible impact of climate
+1373 - Article in Book - Q16615 - Modeling the possible impact of climate
 
-Conference Paper - Q16027 - Impact of climate
+489 - Conference Paper - Q16027 - Impact of climate
 
-Lecture - Q16028 - Quantifizierung des Einflusses
+469 - Lecture - Q16028 - Quantifizierung des Einflusses
 
-Report - Q16070 - Ermittlung von Hochwasser
+377 - Report - Q16070 - Ermittlung von Hochwasser
 
-Electronic Publication - Q16048 - Topography-based
+352 - Electronic Publication - Q16048 - Topography-based
 
-Book - Q20945 - climate change global risk
+129 - Book - Q20945 - climate change global risk
 
-Newspaper Publication - Q23048 - warum das Grüne paradox
+110 - Newspaper Publication - Q23048 - warum das Grüne paradox
 
-Edited Book - Q16226 - Earth system Analysis
+101 - Edited Book - Q16226 - Earth system Analysis
 
-Thesis - Q17308 - Eine Methode zur Validierung
+12 - Thesis - Q17308 - Eine Methode zur Validierung
 
-Data Publication - Q23686 - The primap
+22 - Data Publication - Q23686 - The primap
 
-Software Publication - Q23662 - Titel
+12 - Software Publication - Q23662 - Titel
 
-Diploma - Q18327 - Modelltheoretische Untersuchungen
+4 - Diploma - Q18327 - Modelltheoretische Untersuchungen
 
-Conference Proceedings - Q17767 - Global environmental change
+3 - Conference Proceedings - Q17767 - Global environmental change
 
-Habilitation - Q22021 - Water and vegetarian
+1 - Habilitation - Q22021 - Water and vegetarian
 

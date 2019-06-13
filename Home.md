@@ -6,6 +6,7 @@ Welcome to the documentation wiki!
 * [Access Wikibase](https://github.com/code-openness/Documentation/wiki/Access-Wikibase)
 * [Virtual Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)
 * [Technology](https://github.com/code-openness/Documentation/wiki/Technology)
+* [Wikibase Query Service](https://github.com/code-openness/Documentation/wiki/Wikibase-Query-Service)
 
 # Team 3: Data Visualization
 * [Intro to Team Goal](https://github.com/code-openness/Documentation/wiki/Contextualization-Visualization-with-Scholia)

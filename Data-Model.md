@@ -205,3 +205,27 @@ After we tried some time to work with our preliminary data model, we noticed som
 
 Our revised data model looks like this: 
 ![](https://user-images.githubusercontent.com/46645533/59503820-ade73380-8ea1-11e9-904f-e635717fcf41.jpg)
+
+We habe research the wikidata data model to find corresponding properties to match our columns' names and publications.
+
+|Frequency|Column in PIK data set|Wikidata property|
+|---|---|---|
+|8261|title| title P1476| 
+|8258 |keywords| 
+|8235| year | publication date P577 | 
+|8080|authors| author P50 | 
+|7796 | publisher | publisher P123 |
+| 6299| startpage | number of pages P1104| 
+|6034| endpage | number of pages P1104 |
+|4493| journal | academic journal Q737498 | 
+|4468|x4 ( = DOI / Identifier)| DOI P356|
+|3879| vol | volume P478|
+|3462| issue | issue P433
+|2922|place|place of publication P291|
+|1656 | editors | editor P98 |
+|1516| booktitle | | 
+|1340| relation (= Serie) | part of the Series P179| 
+|974| link |
+|921|comment|
+|385|conference|
+

@@ -199,3 +199,10 @@ SELECT ?workLabel WHERE {
  ?work P<author> Q<creator: Stock, M.> 
 }
 ```
+
+
+## Revised data model: 
+After we tried some time to work with our preliminary data model, we noticed some things. We discarded the old data model because our long-term goal is to get the data on Wikidata. Our first data model didn't match Wikidata's data model at all.  We have also made great progress in cleaning up the data set, which has changed it in some places. This allows us to deal better with the data and use it differently than previously thought. 
+Our revised data model looks like this: 
+
+Translated with www.DeepL.com/Translator

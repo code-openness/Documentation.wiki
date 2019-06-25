@@ -206,7 +206,9 @@ After we tried some time to work with our preliminary data model, we noticed som
 Our revised data model looks like this: 
 ![](https://user-images.githubusercontent.com/46645533/59503820-ade73380-8ea1-11e9-904f-e635717fcf41.jpg)
 
-We habe research the wikidata data model to find corresponding properties to match our columns' names and publications.
+To have a better overview of our data, we, first of all, let you tell us how much data is currently available in the columns.  We have research the wikidata data model to find corresponding properties to match our columns' names and publications.
+
+Our initial overview is shown here in a table: 
 
 |Frequency|Column in PIK data set|Wikidata property|
 |---|---|---|
@@ -231,7 +233,7 @@ We habe research the wikidata data model to find corresponding properties to mat
 
 
 
-
+Now that we knew exactly which Column in PIK data set we were still missing, we searched directly for the missing one and filled it in further. Therefore we have now created a list of the Wikidata property for each column in PIK data set and each type, which we can use from now on. 
 
 ### Publications
 a publication is an [instance of (P31)](https://www.wikidata.org/wiki/Property:P31) one of the following items:

@@ -59,7 +59,6 @@ While we tried to stick to the WikiData Data Model when importing our data, we d
 
 Here is a list with our chosen properties and the corresponding data types that each property accepts:
 
-//TODO: update when we have defined all different data types
 
 |name|data type|
 |---|---|
@@ -203,6 +202,6 @@ SELECT ?workLabel WHERE {
 
 ## Revised data model: 
 After we tried some time to work with our preliminary data model, we noticed some things. We discarded the old data model because our long-term goal is to get the data on Wikidata. Our first data model didn't match Wikidata's data model at all.  We have also made great progress in cleaning up the data set, which has changed it in some places. This allows us to deal better with the data and use it differently than previously thought. 
-Our revised data model looks like this: 
 
-Translated with www.DeepL.com/Translator
+Our revised data model looks like this: 
+![](https://user-images.githubusercontent.com/46645533/59503820-ade73380-8ea1-11e9-904f-e635717fcf41.jpg)

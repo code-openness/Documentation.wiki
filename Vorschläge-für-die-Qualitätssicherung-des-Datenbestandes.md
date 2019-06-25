@@ -16,6 +16,8 @@ In der Spalte **Year** gibt es Einträge, die nur das Jahr der Publikation beinh
 Für den Ort (Spalte **place**) wäre es am besten nicht nur das Land aufzulisten, sondern zur besseren Eingrenzung auch die Stadt. 
 
 In der Spalte **X4** steht die **DOI**, bei der ist es wichtig das der vollständige DOI-Link vorhanden ist. Die fehlenden DOIs wurden von uns mithilfe von CrossRef Api ( oder Web of Science API) hinzugefügt.
+
+Die beiden Spalten **publisher** und **journal** haben wir im Grunde gleich behandelt. Einträge, welche dasselbe aussagen sollen, aber unterschiedlich geschrieben wurden, wurden in ein identisches Format verwandelt. Als Beispiel Ökom. Für Ökom gab es 4 verschiedene Schreibweisen: Ökom, ökom, Oekom und oekom. Für solche Fälle wurde im Internet nach der offiziellen Schreibweise gesucht und in den Daten korrigiert. Also ist in den beiden Spalten wieder das Format der Daten wichtig gewesen, sprich die Rechtschreibung und außerdem die Groß- und Kleinschreibung, da es sich sonst um zwei verschiedene Einträge handelt. 
  
 Einige Spalten enthalten nur sehr wenig Daten, wie zum Beispiel **Comment** (ca. 88% leere Zellen), **Link** (ca. 88%), **Relation** (ca. 84%), **Conference** (ca. 95%), **Issue** (ca. 50%) und **vol** (ca. 50%). Diese weiter aufzufüllen ist per Hand für einen Entwickler sehr arbeits- und zeitaufwendig. Um die Daten gut zu visualisieren oder weiterzuverarbeiten sind es daher in einigen Spalten zu wenige. Es wäre besser, wenn solche Spalten angelegt werden, diese auch möglichst vollständig auszufüllen. 
 

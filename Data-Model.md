@@ -232,8 +232,8 @@ We habe research the wikidata data model to find corresponding properties to mat
 
 
 
-# Initial draft of the new data model
-## Publications
+
+### Publications
 a publication is an [instance of (P31)](https://www.wikidata.org/wiki/Property:P31) one of the following items:
   - `paperr`: article [Q191067](https://www.wikidata.org/wiki/Q191067)
   - `papern`: article [Q191067](https://www.wikidata.org/wiki/Q191067)
@@ -254,13 +254,13 @@ a publication is an [instance of (P31)](https://www.wikidata.org/wiki/Property:P
   - `thesis`: doctoral thesis [Q187685](https://www.wikidata.org/wiki/Q187685)
   - `proceedings`: proceedings [Q1143604](https://www.wikidata.org/wiki/Q1143604)
 
-## Authors & Editors
+### Authors & Editors
   - `author`: Author [Q482980](https://www.wikidata.org/wiki/Q482980)
     - `author`: a work has [author (P50)](https://www.wikidata.org/wiki/Property:P50) property
   - `editor`: Editor [Q1607826](https://www.wikidata.org/wiki/Q1607826)
     - `editor`: a work has [editor (P98)](https://www.wikidata.org/wiki/Property:P98) property
 
-## Others
+### Others
   - `publisher`: Publisher [Q2085381](https://www.wikidata.org/wiki/Q2085381)
     - `publisher`: a work is [published (P123)](https://www.wikidata.org/wiki/Property:P123) by a Publisher
   - `journal`: academic journal [Q737498](https://www.wikidata.org/wiki/Q737498)

@@ -229,3 +229,52 @@ We habe research the wikidata data model to find corresponding properties to mat
 |921|comment|
 |385|conference|
 
+
+
+
+# Initial draft of the new data model
+## Publications
+a publication is an [instance of (P31)](https://www.wikidata.org/wiki/Property:P31) one of the following items:
+  - `paperr`: article [Q191067](https://www.wikidata.org/wiki/Q191067)
+  - `papern`: article [Q191067](https://www.wikidata.org/wiki/Q191067)
+  - `inbook`: chapter [Q1980247](https://www.wikidata.org/wiki/Q1980247)
+  - `confpaper`: conference paper [Q23927052](https://www.wikidata.org/wiki/Q23927052)
+  - `lecture`: lecture [Q603773](https://www.wikidata.org/wiki/Q603773)
+  - `report`: report [Q10870555](https://www.wikidata.org/wiki/Q10870555)
+  - `epup`: electronic publication [Q21572908](https://www.wikidata.org/wiki/Q21572908)
+  - `inreport`: research report [Q59387148](https://www.wikidata.org/wiki/Q59387148)
+  - `intseries`: technical report [Q3099732](https://www.wikidata.org/wiki/Q3099732)
+  - `book`: book [Q571](https://www.wikidata.org/wiki/Q571)
+  - `newspaper`: newspaper article [Q2495037](https://www.wikidata.org/wiki/Q2495037)
+  - `edbook`: edited volume [Q1711593](https://www.wikidata.org/wiki/Q1711593)
+  - `data`: data publication [Q17051824](https://www.wikidata.org/wiki/Q17051824)
+  - `software`: software project [Q63437139](https://www.wikidata.org/wiki/Q63437139)
+  - `dipl`: diploma thesis [Q30749496](https://www.wikidata.org/wiki/Q30749496)
+  - `habil`: habilitation thesis [Q1414362](https://www.wikidata.org/wiki/Q1414362)
+  - `thesis`: doctoral thesis [Q187685](https://www.wikidata.org/wiki/Q187685)
+  - `proceedings`: proceedings [Q1143604](https://www.wikidata.org/wiki/Q1143604)
+
+## Authors & Editors
+  - `author`: Author [Q482980](https://www.wikidata.org/wiki/Q482980)
+    - `author`: a work has [author (P50)](https://www.wikidata.org/wiki/Property:P50) property
+  - `editor`: Editor [Q1607826](https://www.wikidata.org/wiki/Q1607826)
+    - `editor`: a work has [editor (P98)](https://www.wikidata.org/wiki/Property:P98) property
+
+## Others
+  - `publisher`: Publisher [Q2085381](https://www.wikidata.org/wiki/Q2085381)
+    - `publisher`: a work is [published (P123)](https://www.wikidata.org/wiki/Property:P123) by a Publisher
+  - `journal`: academic journal [Q737498](https://www.wikidata.org/wiki/Q737498)
+    - `published in`: a publication is [published in (P1433)](https://www.wikidata.org/wiki/Property:P1433) a journal
+  - `issue`: (literal) a publication has an [issue (P433)](https://www.wikidata.org/wiki/Property:P433)
+  - `vol`: (literal) a publication has a [volume (P478)](https://www.wikidata.org/wiki/Property:P478)
+  - `startpage & endpage`: literal
+    - `number of pages` a publication has [number of pages (P1104)](https://www.wikidata.org/wiki/Property:P1104)
+  - `DOI`: literal [DOI (P356)](https://www.wikidata.org/wiki/Property:P356)
+  - `year`: literal [publication date (P577)](https://www.wikidata.org/wiki/Property:P577)
+  - `[---]`: a place where a publication was published (country/city/etc...)
+    - `place`: a publication has property [place of publication P291](https://www.wikidata.org/wiki/Property:P291) to the place where it was published
+  - `[---]`: a series of publications
+    - `series`: a publication is [part of the series (P179)](https://www.wikidata.org/wiki/Property:P179)
+  - `[---]`: anything...
+    - `keywords`: a publication has a list of [main subjects (P921)](https://www.wikidata.org/wiki/Property:P921)
+

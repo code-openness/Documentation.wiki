@@ -206,6 +206,8 @@ After we tried some time to work with our preliminary data model, we noticed som
 Our revised data model looks like this: 
 ![](https://user-images.githubusercontent.com/46645533/59503820-ade73380-8ea1-11e9-904f-e635717fcf41.jpg)
 
+The graphic shows how the data types in Wikidata are connected and which subclasses exist for a class. We can now use these classes as our orientation and edit our data set using the graphic so that our data fits into the Wikidata format.   
+
 To have a better overview of our data, we, first of all, let you tell us how much data is currently available in the columns.  We have research the wikidata data model to find corresponding properties to match our columns' names and publications.
 
 Our initial overview is shown here in a table: 

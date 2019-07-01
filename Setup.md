@@ -32,7 +32,7 @@ export MEDIA_WIKI_SERVER=http://localhost:8181
 export MEDIA_WIKI_SERVER=http://localhost:8181
 ```
 * Save `import.sh` file
-* execute import.sh
+* execute `import.sh`
 ```console
 ./import.sh
 ```

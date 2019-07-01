@@ -12,6 +12,6 @@ rm -rf apicache-py3 && rm -rf import_env && rm -rf pywikibot.lwp && rm -rf user-
 ``` 
 to delete the temporary data 
 
-*_Now you have an empty Wikibase instance again._* 
+_**Now you have an empty Wikibase instance again.**_ 
 
 If you want to kill all Docker Containers you can do Clean Up under this [link](https://github.com/code-openness/pik-wikibase/blob/master/README.md).

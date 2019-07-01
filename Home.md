@@ -7,7 +7,7 @@ Welcome to the documentation wiki!
 * [Pik-Wikibase](https://github.com/code-openness/pik-wikibase)
 * [Virtual Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)
 * [Setup](https://github.com/code-openness/Documentation/wiki/Setup)
-* [Clean up](https://github.com/code-openness/Documentation/wiki/Clean Up)
+* [Clean up](https://github.com/code-openness/Documentation/wiki/Clean-Up)
 * [Wikibase Query Service](https://github.com/code-openness/Documentation/wiki/Wikibase-Query-Service)
 
 # Team 3: Data Visualization

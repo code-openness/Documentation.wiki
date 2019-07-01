@@ -10,8 +10,7 @@
 
 **Executing the script**
 * Clone the [data-mapping](https://github.com/code-openness/data-mapping) repository
-
+---
   git clone git@github.com:code-openness/data-mapping.git
-
-test
-
+---
+* test

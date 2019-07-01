@@ -4,6 +4,7 @@ Welcome to the documentation wiki!
 * [Concrete Example of the Data Model](https://github.com/code-openness/Documentation/wiki/Concrete-Example-of-our-Model)
 # Team 2: Data Mapping
 * [Access Wikibase](https://github.com/code-openness/Documentation/wiki/Access-Wikibase)
+* [Pik-Wikibase](https://github.com/code-openness/pik-wikibase)
 * [Virtual Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)
 * [Setup](https://github.com/code-openness/Documentation/wiki/Setup)
 * [Clean up]()

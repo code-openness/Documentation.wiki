@@ -4,4 +4,4 @@
 
 **Bot Password**
 * Open and login to Wikibase in browser (address, username and password are specified in docker-compose.yml)
-* Go to Special Pages -> Bot passwords     ({address}/wiki/Special:BotPasswords)
+* Go to Special Pages -> Bot passwords  {address}/wiki/Special:BotPasswords

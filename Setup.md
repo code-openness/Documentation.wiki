@@ -1,5 +1,5 @@
 **Docker**
-* Setup Docker [as shown in](https://github.com/code-openness/pik-wikibase)
+* Setup Docker [as shown here](https://github.com/code-openness/pik-wikibase)
 * Start Docker
 ```console
 docker-compose up

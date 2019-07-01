@@ -10,7 +10,11 @@
 
 **Executing the script**
 * Clone the [data-mapping](https://github.com/code-openness/data-mapping) repository
-```
+```console
   git clone git@github.com:code-openness/data-mapping.git
 ```
-* test
+* Open data-mapping/import.sh in editor
+* Paste your bot password 
+```console
+export BOT_PASSWORD=bot@7f7fqvfd5v5mn0nb7v214pu8vtj2vif8
+```

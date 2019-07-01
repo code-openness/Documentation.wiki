@@ -5,7 +5,7 @@ Welcome to the documentation wiki!
 # Team 2: Data Mapping
 * [Access Wikibase](https://github.com/code-openness/Documentation/wiki/Access-Wikibase)
 * [Virtual Machine](https://github.com/code-openness/Documentation/wiki/Virtual-Machine)
-* [Technology](https://github.com/code-openness/Documentation/wiki/Technology)
+* [Setup](https://github.com/code-openness/Documentation/wiki/Setup)
 * [Wikibase Query Service](https://github.com/code-openness/Documentation/wiki/Wikibase-Query-Service)
 
 # Team 3: Data Visualization

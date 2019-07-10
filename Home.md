@@ -1,7 +1,7 @@
 Welcome to the documentation wiki!
 # Team 1: Data Context
 * [Data Cleansing and Model](https://github.com/code-openness/Documentation/wiki/Data-Cleansing-and-Model)
-* [Concrete Example of the Data Model](https://github.com/code-openness/Documentation/wiki/Concrete-Example-of-our-Model)
+* [Concrete Example of the Data Model (deprecated)](https://github.com/code-openness/Documentation/wiki/Concrete-Example-of-our-Model)
 * [Requirement List](https://github.com/code-openness/Documentation/wiki/Vorschläge-für-die-Qualitätssicherung-des-Datenbestandes)
 # Team 2: Data Mapping
 * [Access Wikibase](https://github.com/code-openness/Documentation/wiki/Access-Wikibase)
